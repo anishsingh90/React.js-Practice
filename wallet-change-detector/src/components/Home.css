@@ -1,0 +1,23 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* content top se start hoga */
+  align-items: center; /* horizontally center */
+  text-align: center;
+  min-height: 80vh; /* matches navbar */
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  padding-top: 61px; /* top se thoda niche content */
+}
+
+.home-container h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.home-container p {
+  font-size: 1rem;
+  max-width: 600px;
+  line-height: 1.6;
+  opacity: 0.85;
+}

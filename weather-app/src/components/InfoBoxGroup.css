@@ -1,0 +1,45 @@
+.info-box-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  height: 40vh; /* same as WeatherHeader */
+  width: 30vw;
+  align-content: space-between;
+  justify-content: space-between;
+}
+
+.info-box {
+  width: calc(50% - 8px);
+  height: calc(50% - 8px);
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+.info-icon {
+  font-size: 32px;
+  color: #0077b6;
+}
+
+.info-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-label {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0;
+  color: #333;
+}
+
+.info-value {
+  font-size: 1.25rem;
+  margin: 4px 0 0;
+  color: #222;
+}

@@ -1,0 +1,18 @@
+.main-layout {
+  display: flex;
+  flex-direction: column; /* 🔽 stack top-section and HourlyForecast vertically */
+  gap: 24px;
+  padding: 24px;
+}
+
+.top-section {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.top{
+  font-weight:1500;
+  font-size: 40px;
+  margin-left: 20px;
+}

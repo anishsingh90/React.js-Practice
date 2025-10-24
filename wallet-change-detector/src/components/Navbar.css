@@ -1,0 +1,39 @@
+.navbar {
+  width: 100%;
+  padding: 15px 30px;
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  position: fixed; /* fixes navbar at top */
+  top: 0;
+  left: 0; 
+  z-index: 999; /* ensures navbar stays above content */
+  backdrop-filter: blur(8px); /* apply blur */
+  -webkit-backdrop-filter: blur(8px); /* safari support */
+  transition: background-color 0.3s ease;
+}
+
+/* Add top padding to home container to avoid overlap */
+.home-container {
+  padding-top: 80px; /* adjust based on navbar height */
+}
+
+.navbar-left h2 {
+  margin: 0;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.navbar-right .github-icon {
+  color: #ffffff;
+  margin-left: auto;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.navbar-right .github-icon:hover {
+  color: #ff66b3;
+  transform: scale(1.1);
+}

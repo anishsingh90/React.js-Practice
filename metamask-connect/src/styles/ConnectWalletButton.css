@@ -1,0 +1,40 @@
+.wallet-button-container {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.connect-button {
+  background-color: #f6851b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.connect-button:hover {
+  background-color: #e2761b;
+}
+
+.disconnect-popup {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background-color: #fff;
+  color: #333;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  z-index: 10;
+  white-space: nowrap;
+}
+
+.disconnect-popup:hover {
+  background-color: #f2f2f2;
+}
